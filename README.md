@@ -2,7 +2,6 @@
 
 Sistema desktop para gerenciamento de clientes, inventário e locações de itens para festas.
 
-**Integrantes:** (Jairo e Raphael)
 
 ## Descrição do sistema
 Uma locadora de itens para festas controla clientes, pedidos e estoque de forma manual, o que gera
