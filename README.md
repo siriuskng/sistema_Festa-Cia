@@ -1,7 +1,6 @@
 # Festa e Cia
 
 Sistema desktop para gerenciamento de clientes, inventário e locações de itens para festas.
-Projeto Final de POO.
 
 **Integrantes:** (Jairo e Raphael)
 
